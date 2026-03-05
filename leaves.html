@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leave Management System</title>
+    <style>
+        body { font-family: Arial, sans-serif; }
+        table { width: 100%; border-collapse: collapse; }
+        th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+        th { background-color: #f4f4f4; }
+    </style>
+</head>
+<body>
+    <h1>Leave Management System</h1>
+
+    <h2>Leave Requests</h2>
+    <form id="leaveRequestForm">
+        <label for="employeeName">Employee Name:</label>
+        <input type="text" id="employeeName" name="employeeName" required>
+        <label for="leaveType">Leave Type:</label>
+        <select id="leaveType" name="leaveType" required>
+            <option value="sick">Sick Leave</option>
+            <option value="annual">Annual Leave</option>
+            <option value="casual">Casual Leave</option>
+        </select>
+        <label for="startDate">Start Date:</label>
+        <input type="date" id="startDate" name="startDate" required>
+        <label for="endDate">End Date:</label>
+        <input type="date" id="endDate" name="endDate" required>
+        <button type="submit">Request Leave</button>
+    </form>
+
+    <h2>Approval Status</h2>
+    <table id="approvalStatusTable">
+        <tr>
+            <th>Employee Name</th>
+            <th>Leave Type</th>
+            <th>Start Date</th>
+            <th>End Date</th>
+            <th>Status</th>
+        </tr>
+        <!-- Rows will be populated dynamically -->
+    </table>
+
+    <h2>Leave Balance Tracking</h2>
+    <p id="leaveBalance">Annual Leave Balance: 10 days</p>
+
+    <script>
+        // JavaScript to handle leave requests, approval status updates, and leave balance tracking
+        document.getElementById('leaveRequestForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+            // Logic to submit leave request goes here
+            alert('Leave request submitted!');
+        });
+    </script>
+</body>
+</html>
